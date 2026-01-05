@@ -12,9 +12,10 @@ namespace RetailLitePOS.Data
         public static SqlConnection Create()
         {
             return new SqlConnection(
-                "Server=(localdb)\\MSSQLLocalDB;" +
+                "Server=SHEPI\\SQLEXPRESS;" +
                 "Database=RetailLitePOS;" +
-                "Trusted_Connection=True;");
+                "Trusted_Connection=True;" +
+                "Encrypt=False;");
         }
     }
 }
